@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<resources>
+    <string name="firestore_database_id" translatable="false">ai-studio-android-immunove-80f229d3-710f-4916-be3b-17f4c3427192</string>
+    <string name="recaptcha_site_key" translatable="false">6LeC1ywuAAAAAAioGPj0Ide4fNDZqQYr36vLOU_d</string>
+</resources>
